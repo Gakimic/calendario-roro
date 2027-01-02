@@ -9,74 +9,74 @@ REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
 UID:t51562848546a10afc6246fa1d4c48d7@multiterminais-t5.local
-DTSTAMP:20270102T082049Z
-LAST-MODIFIED:20270102T082049Z
-SEQUENCE:29981300
+DTSTAMP:20270102T083628Z
+LAST-MODIFIED:20270102T083628Z
+SEQUENCE:29981316
 DTSTART:20270103T040000Z
 DTEND:20270103T213000Z
-SUMMARY:[PREVISTO] GRANDE SIERRA LEONE (V.626N)
+SUMMARY:[PRATICAGEM] GRANDE SIERRA LEONE (V.626N)
 LOCATION:Terminal T5 MultiTerminais — Porto do Rio de Janeiro (T5)
-DESCRIPTION:Navio: GRANDE SIERRA LEONE\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 626N (Viagem NORTE)\nStatus: PREVISTO\nAtracação: 03/01/2027 01:00 | Saída: 03/01/2027 18:30\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/\nVesselFinder: https://www.vesselfinder.com/vessels/details/9437945
+DESCRIPTION:Navio: GRANDE SIERRA LEONE\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 626N (Viagem NORTE)\nStatus: PREVISTO | Praticagem OK\nAtracação: 03/01/2027 01:00 | Saída: 03/01/2027 18:30\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:t50b3518d14572e868dc2c368ab9d49e@multiterminais-t5.local
-DTSTAMP:20270102T082049Z
-LAST-MODIFIED:20270102T082049Z
-SEQUENCE:29981300
+DTSTAMP:20270102T083628Z
+LAST-MODIFIED:20270102T083628Z
+SEQUENCE:29981316
 DTSTART:20270107T113000Z
 DTEND:20270108T113000Z
-SUMMARY:[PREVISTO] GRANDE NIGERIA (V.726S)
+SUMMARY:[PRATICAGEM] GRANDE NIGERIA (V.726S)
 LOCATION:Terminal T5 MultiTerminais — Porto do Rio de Janeiro (T5)
-DESCRIPTION:Navio: GRANDE NIGERIA\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 726S (Viagem SUL)\nStatus: PREVISTO\nAtracação: 07/01/2027 08:30 | Saída: 08/01/2027 08:30\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/\nVesselFinder: https://www.vesselfinder.com/vessels/details/9246580
+DESCRIPTION:Navio: GRANDE NIGERIA\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 726S (Viagem SUL)\nStatus: PREVISTO | Praticagem OK\nAtracação: 07/01/2027 08:30 | Saída: 08/01/2027 08:30\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:t5708b5cafc02f3ed9261a9a3483078e@multiterminais-t5.local
-DTSTAMP:20270102T082049Z
-LAST-MODIFIED:20270102T082049Z
-SEQUENCE:29981300
+DTSTAMP:20270102T083628Z
+LAST-MODIFIED:20270102T083628Z
+SEQUENCE:29981316
 DTSTART:20270115T230000Z
 DTEND:20270116T230000Z
-SUMMARY:[PREVISTO] GRANDE BUENOS AIRES (V.127S)
+SUMMARY:[PRATICAGEM] GRANDE BUENOS AIRES (V.127S)
 LOCATION:Terminal T5 MultiTerminais — Porto do Rio de Janeiro (T5)
-DESCRIPTION:Navio: GRANDE BUENOS AIRES\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 127S (Viagem SUL)\nStatus: PREVISTO\nAtracação: 15/01/2027 20:00 | Saída: 16/01/2027 20:00\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/\nVesselFinder: https://www.vesselfinder.com/vessels/details/9253210
+DESCRIPTION:Navio: GRANDE BUENOS AIRES\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 127S (Viagem SUL)\nStatus: PREVISTO | Praticagem OK\nAtracação: 15/01/2027 20:00 | Saída: 16/01/2027 20:00\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:t5b0aaf0086f531006b562a3df7a45f3@multiterminais-t5.local
-DTSTAMP:20270102T082049Z
-LAST-MODIFIED:20270102T082049Z
-SEQUENCE:29981300
+DTSTAMP:20270102T083628Z
+LAST-MODIFIED:20270102T083628Z
+SEQUENCE:29981316
 DTSTART:20270119T083000Z
 DTEND:20270120T083000Z
-SUMMARY:[PREVISTO] MICHIGAN HIGHWAY (V.184A)
+SUMMARY:[PRATICAGEM] MICHIGAN HIGHWAY (V.184A)
 LOCATION:Terminal T5 MultiTerminais — Porto do Rio de Janeiro (T5)
-DESCRIPTION:Navio: MICHIGAN HIGHWAY\nArmador/Linha: K-LINE | SRV: K.LINE\nViagem: 184A\nStatus: PREVISTO\nAtracação: 19/01/2027 05:30 | Saída: 20/01/2027 05:30\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/\nVesselFinder: https://www.vesselfinder.com/vessels/details/9339832
+DESCRIPTION:Navio: MICHIGAN HIGHWAY\nArmador/Linha: K-LINE | SRV: K.LINE\nViagem: 184A\nStatus: PREVISTO | Praticagem OK\nAtracação: 19/01/2027 05:30 | Saída: 20/01/2027 05:30\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:t53d6c8efffafb05f039258d5d28c01d@multiterminais-t5.local
-DTSTAMP:20270102T082049Z
-LAST-MODIFIED:20270102T082049Z
-SEQUENCE:29981300
+DTSTAMP:20270102T083628Z
+LAST-MODIFIED:20270102T083628Z
+SEQUENCE:29981316
 DTSTART:20270119T100000Z
 DTEND:20270120T100000Z
-SUMMARY:[PREVISTO] BOSPORUS HIGHWAY (V.169A)
+SUMMARY:[PRATICAGEM] BOSPORUS HIGHWAY (V.169A)
 LOCATION:Terminal T5 MultiTerminais — Porto do Rio de Janeiro (T5)
-DESCRIPTION:Navio: BOSPORUS HIGHWAY\nArmador/Linha: K-LINE | SRV: K.LINE\nViagem: 169A\nStatus: PREVISTO\nAtracação: 19/01/2027 07:00 | Saída: 20/01/2027 07:00\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/\nVesselFinder: https://www.vesselfinder.com/vessels/details/9519107
+DESCRIPTION:Navio: BOSPORUS HIGHWAY\nArmador/Linha: K-LINE | SRV: K.LINE\nViagem: 169A\nStatus: PREVISTO | Praticagem OK\nAtracação: 19/01/2027 07:00 | Saída: 20/01/2027 07:00\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:t52d62aea9eb6157d909168214581f42@multiterminais-t5.local
-DTSTAMP:20270102T082049Z
-LAST-MODIFIED:20270102T082049Z
-SEQUENCE:29981300
+DTSTAMP:20270102T083628Z
+LAST-MODIFIED:20270102T083628Z
+SEQUENCE:29981316
 DTSTART:20270120T230000Z
 DTEND:20270121T230000Z
-SUMMARY:[PREVISTO] GRANDE NIGERIA (V.726N)
+SUMMARY:[PRATICAGEM] GRANDE NIGERIA (V.726N)
 LOCATION:Terminal T5 MultiTerminais — Porto do Rio de Janeiro (T5)
-DESCRIPTION:Navio: GRANDE NIGERIA\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 726N (Viagem NORTE)\nStatus: PREVISTO\nAtracação: 20/01/2027 20:00 | Saída: 21/01/2027 20:00\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/\nVesselFinder: https://www.vesselfinder.com/vessels/details/9246580
+DESCRIPTION:Navio: GRANDE NIGERIA\nArmador/Linha: GRIMALDI | SRV: GRIMALDI\nViagem: 726N (Viagem NORTE)\nStatus: PREVISTO | Praticagem OK\nAtracação: 20/01/2027 20:00 | Saída: 21/01/2027 20:00\nBerço: T5 — MultiTerminais T5 (Porto do Rio)\nPainel online: https://gakimic.github.io/calendario-roro/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
